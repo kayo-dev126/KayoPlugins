@@ -4,7 +4,7 @@
 ### High-Performance Minecraft Plugins & Systems
 
 <p align="center">
-  <a href="https://discord.gg/seu-link">
+  <a href="https://discord.gg/TudWBtn6">
     <img src="https://img.shields.io/badge/Discord-Comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://github.com/KayoPlugins/KayoSkills/releases">
