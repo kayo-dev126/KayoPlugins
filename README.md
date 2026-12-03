@@ -21,7 +21,7 @@
 | :--- | :---: | :--- | :---: |
 | [**KayoSkills**](https://github.com/KayoPlugins/KayoSkills) | `Free & Premium` | Sistema completo de habilidades com física e animações 3D | 🟢 Ativo |
 | [**KayoCrates**](https://github.com/KayoPlugins/KayoCrates) | `Free & Premium` | Sistema completo de crates universal com animações 3D | 🟢 Ativo |
-| [**KayoCrates**](https://github.com/KayoPlugins/KayoEngines) | `Free` | Sistema novo de Fendas e Gemas personalizadas com textura. | 🟢 Ativo |
+| [**KayoEngines**](https://github.com/KayoPlugins/KayoEngines) | `Free` | Sistema novo de Fendas e Gemas personalizadas com textura. | 🟢 Ativo |
 
 <br>
 
